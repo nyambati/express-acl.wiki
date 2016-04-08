@@ -1,5 +1,10 @@
-#### How to write ACL rules
-Assuming you have an blog application, and you want to make blogs read only, deny user ability to delete their own account. You want the admin to have all the access on resources.
+### How to write ACL rules
+
+Designing a good ACL is important to ensure that your application traffic is handled well and effectively. In this page, I am going to show you how to design a good ACL based on your application needs.
+
+***
+
+Assuming you have a blog application, and you want to make blogs read only, deny user ability to delete their own account. You want the admin to have all the access on resources.
 
 #### solution:
 
