@@ -48,7 +48,8 @@ Now that we have established that lets write our config file. Our `config.json` 
      "resource": "users",
      "methods": [
        "DELETE",
-     ]
+     ],
+    "action":"deny"
    }, {
      "resource": "users",
      "methods": [
