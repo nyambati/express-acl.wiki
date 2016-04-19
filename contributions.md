@@ -5,10 +5,19 @@ Contributions to this project in terms of fixes, new features and suggestions ar
 1. Fork the project from GitHub
 
 2. Clone the repository to your local machine
+```
+   $ git clone <project url>
+```
 
 3. Install the development dependencies
+```
+  $ npm install
+```
 
 4. Run tests
+```
+  $ npm test
+```
 
 ## Creating a branch
 All branch names should be descriptive of the feature or fix e.g changing filenames should be as feature/changing-filenames.
