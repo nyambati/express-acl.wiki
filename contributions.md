@@ -26,5 +26,6 @@ $ git checkout -b feature/<branch-name> develop
 
 ```
 
+The project code is is the lib folder, and tests in the tests folder. We user Mocha to run our tests. After your are done with you feature, Ensure that they are well tested, documented and examples usage are included. Untested features will not be accepted. if your require more information feel free to contact me.
 
 
