@@ -6,23 +6,25 @@ Contributions to this project in terms of fixes, new features and suggestions ar
 
 2. Clone the repository to your local machine
 ```
-   $ git clone <project url>
+$ git clone <project url>
 ```
 
 3. Install the development dependencies
 ```
-  $ npm install
+$ npm install
 ```
 
 4. Run tests
 ```
-  $ npm test
+$ npm test
 ```
 
 ## Creating a branch
 All branch names should be descriptive of the feature or fix e.g changing filenames should be as feature/changing-filenames.
 ```
-  $ git checkout -b feature/<branch-name> develop 
+$ git checkout -b feature/<branch-name> develop 
 
 ```
+
+
 
