@@ -32,7 +32,7 @@ The admin group has access to all resource and can perform all operation on any 
 
 For you to formulate good ACL rules, you need to understand the princple of negation. ` To allow is to deny and to deny is to allow`, confusing right? how can you deny and allow at the same time?. Lets look at this example, if I have 4 methods  `POST, GET, PUT, DELETE` and  I deny `POST`. This is same as saying allow `GET,PUT,DELETE` and if I allow `POST` is same as saying deny `GET,PUT,DELETE`.
 
-Now that we have established that lets write our config file. Our `config.json` will look like this:
+Now that we have established that lets write our config file. Our `nacl.json` will look like this:
 
 ```json
 {
