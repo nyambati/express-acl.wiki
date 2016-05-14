@@ -39,23 +39,48 @@ Now that we have established that lets write our config file. Our `config.json` 
    "group": "admin",
    "permissions": [{
      "resource": "*",
-     "methods": "*"
-   }],
-   "action": "allow"
- }, {
+     "methods": "*",
+     "action": "allow"
+   }]
+ },
+ {
    "group": "user",
-   "permissions": [{
+   "permissions": [
+   {
      "resource": "users",
      "methods": [
        "DELETE",
      ],
     "action":"deny"
-   }, {
+   }, 
+   {
      "resource": "users",
      "methods": [
        "GET",
-     ]
-   }],
-   "action": "allow"
+     ],
+    "action": "allow"
+   }]
  }]
+```
+
+YAML syntax
+
+```yml
+# Admin user group
+- group: admin
+  permissions:
+    - resource: '*'
+      methods: '*'
+# User user group
+- group: user
+  permissions:
+    - resource: users
+      methods:
+        - DELETE
+      action: deny
+
+    - resource: 'blogs'
+      methods:
+        - GET
+      action: allow
 ```
