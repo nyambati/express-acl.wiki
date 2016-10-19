@@ -105,7 +105,7 @@ feat(kafka): implement exactly once delivery
 The PR title should be named using the following format:
 
 ```
-#[STORY_ID] [Story description]
+#[ISSUE ID] [Story description]
 ```
 
 #### PR Description Template
