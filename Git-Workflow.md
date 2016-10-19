@@ -33,7 +33,7 @@ Branches created should be named using the following format:
 **Example**
 
 ```
-ft-resources-rest-endpoints-3
+ft-customize-error-response-3
 ```
 
 ### Commit Message
