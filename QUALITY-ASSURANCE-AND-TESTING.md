@@ -12,42 +12,29 @@ This tests are used to test the bebavour of the module when exposed to diffrent 
 
 ```js
 context('When config file path is specified', function() {
+
     it('Should return a map of the ACL rules', function() {
-      rules = acl.config({
-        filename: 'config/config.json',
-        path: 'tests'
-      });
-
-      let permissions = rules.get('user');
-      assert(rules);
-      assert(typeof rules, 'object');
-      assert(Array.isArray(permissions), true);
-      assert(permissions.length, 1);
+    // test cases
     });
-  });
 
-
+});
 ```
 ### Unit.
 
 This are test cases that test individual methods used in this module.
 ```js
 describe('Utils.whenGlobAndActionAllow', function() {
-  context('When the Methods are a string', function() {
-    it('should call next when method is string and *', function() {
-        utils.whenGlobAndActionAllow(res, next, null, '*');
-        let data = res._getData();
-        assert(data, true);
-        expect(data).to.be.an('object');
-        assert.deepEqual(data, response.success);
-      });
+    context('When the Methods are a string', function() {
+        it('should call next when method is string and *', function() {
+            // test casess
+        });
     });
 });
 
 ```
 
 ## What do I need?
-To effectively excute local tesing you will be required to install docker client on your local machine. Refer to docker installation guide fo your specific OS.
+To effectively execute local testing, you will be required to install docker client on your local machine. Refer to docker installation guide fo your specific OS.
 
 ## How do I run the tests?
 
