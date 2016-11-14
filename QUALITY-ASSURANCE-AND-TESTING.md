@@ -1,14 +1,22 @@
-Our Teams believes in shipping quality product, therefore we always ensure that all the features or bug fixes made to this project are well tested.
+Our Teams believes in building quality products, therefore we always ensure that all the features or bug fixes made to this project are well tested.
 
-We have added CI integration to our project to make sure that we achived a disired coverage on our code base. Any PR that is not well tested will not be merged. Therefore it is important for you to make sure that you code is well tested before making a PR.
+We have added CI integration to our project to make sure that we achieved a desired (100%) coverage. Any PR that is not well tested will not be merged. Therefore it is important for you to make sure that youR code is well tested before making a PR.
 
 ## Testing
-Our testing enviroment consist of Docker, gulp, mocha and Chai. We are using this tools to provide automated tests both locally and on Travis CI. 
+Our testing environment consists of the following packages and tools:
+- [Gulp](http://gulpjs.com/).
+- [Docker](https://www.docker.com/).
+- [Mocha](https://mochajs.org/).
+- [Chai](http://chaijs.com/).
+- [Codacy](https://www.codacy.com/).
+- [Travis](https://travis-ci.org/)
 
-Our tests are located in the `test` folder. They are divided into behavior and unit tests.
+Our tests are located in the `tests` folder. We have divided them into two categories:
+- Behaviour
+- Unit
 
-### Behavior
-This tests are used to test the bebavour of the module when exposed to diffrent scenarios. This might inlude no role, no rules etc. This are meant to ensure that this module will provide accurate response in a given scenario.
+### Behaviour
+These tests are used to test the behaviour of the module when exposed to different scenarios. This might include no role, no rules etc. These are meant to ensure that this module will provide consistent and accurate response in each given scenario.
 
 ```js
 context('When config file path is specified', function() {
