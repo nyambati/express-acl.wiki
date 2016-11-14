@@ -1,4 +1,3 @@
-# CONTRIBUTIONS
 Contributions to these project can be made in the following capacity:
  - New feature suggestions
  - Bug Fixes
