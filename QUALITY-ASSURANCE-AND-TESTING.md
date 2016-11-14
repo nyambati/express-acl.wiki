@@ -10,9 +10,41 @@ Our tests are located in the `test` folder. They are divided into behavior and u
 ### Behavior
 This tests are used to test the bebavour of the module when exposed to diffrent scenarios. This might inlude no role, no rules etc. This are meant to ensure that this module will provide accurate response in a given scenario.
 
+```js
+context('When config file path is specified', function() {
+    it('Should return a map of the ACL rules', function() {
+      rules = acl.config({
+        filename: 'config/config.json',
+        path: 'tests'
+      });
+
+      let permissions = rules.get('user');
+      assert(rules);
+      assert(typeof rules, 'object');
+      assert(Array.isArray(permissions), true);
+      assert(permissions.length, 1);
+    });
+  });
+
+
+```
 ### Unit.
 
 This are test cases that test individual methods used in this module.
+```js
+describe('Utils.whenGlobAndActionAllow', function() {
+  context('When the Methods are a string', function() {
+    it('should call next when method is string and *', function() {
+        utils.whenGlobAndActionAllow(res, next, null, '*');
+        let data = res._getData();
+        assert(data, true);
+        expect(data).to.be.an('object');
+        assert.deepEqual(data, response.success);
+      });
+    });
+});
+
+```
 
 ## What do I need?
 To effectively excute local tesing you will be required to install docker client on your local machine. Refer to docker installation guide fo your specific OS.
