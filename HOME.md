@@ -46,7 +46,7 @@ Our workflow uses the following Technologies and libraries.
 - [express-unless](https://github.com/jfromaniello/express-unless).
 - [lodash](https://lodash.com/).
 
-Development and testing
+### Development and testing
 - [Gulp](http://gulpjs.com/).
 - [Docker](https://www.docker.com/).
 - [Mocha](https://mochajs.org/).
@@ -56,4 +56,4 @@ Development and testing
 
 # Join our Team 
 
-If you are interested in joining our team follow the intructions on the contribute page
+If you are interested in joining our team follow the instructions on the contribute page
